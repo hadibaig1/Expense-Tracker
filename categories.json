@@ -1,0 +1,304 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Food & Dining",
+      "subcategories": ["Groceries", "Fast Food", "Restaurants", "Coffee & Beverages", "Snacks", "Meal Delivery"]
+    },
+    {
+      "id": 2,
+      "name": "Transportation",
+      "subcategories": ["Public Transit", "Gas & Fuel", "Car Maintenance", "Parking", "Ride-sharing", "Tolls"]
+    },
+    {
+      "id": 3,
+      "name": "Utilities",
+      "subcategories": ["Electricity", "Water", "Gas", "Internet", "Phone Bill", "Trash & Recycling"]
+    },
+    {
+      "id": 4,
+      "name": "Housing",
+      "subcategories": ["Rent", "Mortgage", "Property Tax", "Home Insurance", "HOA Fees", "Repairs"]
+    },
+    {
+      "id": 5,
+      "name": "Healthcare",
+      "subcategories": ["Doctor Visits", "Prescriptions", "Dentist", "Eye Care", "Therapy", "Medical Tests"]
+    },
+    {
+      "id": 6,
+      "name": "Entertainment",
+      "subcategories": ["Movies & Streaming", "Concerts", "Gaming", "Books & E-books", "Hobbies", "Sports Events"]
+    },
+    {
+      "id": 7,
+      "name": "Clothing & Accessories",
+      "subcategories": ["Clothes", "Shoes", "Jewelry", "Handbags", "Belts & Scarves", "Seasonal Items"]
+    },
+    {
+      "id": 8,
+      "name": "Education",
+      "subcategories": ["Tuition", "Books & Supplies", "Courses & Training", "Student Loans", "Tutoring", "School Fees"]
+    },
+    {
+      "id": 9,
+      "name": "Groceries & Household",
+      "subcategories": ["Cleaning Supplies", "Paper Products", "Laundry", "Kitchen Items", "Toiletries", "Pest Control"]
+    },
+    {
+      "id": 10,
+      "name": "Insurance",
+      "subcategories": ["Car Insurance", "Health Insurance", "Home Insurance", "Life Insurance", "Pet Insurance", "Umbrella Policy"]
+    },
+    {
+      "id": 11,
+      "name": "Fitness & Wellness",
+      "subcategories": ["Gym Membership", "Yoga Classes", "Sports Equipment", "Supplements", "Personal Training", "Wellness Apps"]
+    },
+    {
+      "id": 12,
+      "name": "Beauty & Personal Care",
+      "subcategories": ["Hair Care", "Skincare", "Makeup", "Salon Services", "Grooming", "Perfume"]
+    },
+    {
+      "id": 13,
+      "name": "Travel & Vacation",
+      "subcategories": ["Flights", "Hotels", "Tours & Activities", "Travel Insurance", "Luggage", "Vacation Rentals"]
+    },
+    {
+      "id": 14,
+      "name": "Dining Out",
+      "subcategories": ["Breakfast", "Lunch", "Dinner", "Bars & Clubs", "Food Trucks", "Catering"]
+    },
+    {
+      "id": 15,
+      "name": "Subscriptions",
+      "subcategories": ["Music Streaming", "Video Streaming", "Software", "Cloud Storage", "Apps", "Newsletters"]
+    },
+    {
+      "id": 16,
+      "name": "Pet Care",
+      "subcategories": ["Pet Food", "Veterinary", "Pet Supplies", "Grooming", "Training", "Pet Sitting"]
+    },
+    {
+      "id": 17,
+      "name": "Gifts & Donations",
+      "subcategories": ["Gifts for Others", "Birthday Gifts", "Holiday Gifts", "Charity", "Fundraising", "Donations"]
+    },
+    {
+      "id": 18,
+      "name": "Office & Work",
+      "subcategories": ["Office Supplies", "Workspace Equipment", "Work Clothing", "Professional Development", "Commute", "Lunch at Work"]
+    },
+    {
+      "id": 19,
+      "name": "Furniture & Decor",
+      "subcategories": ["Furniture", "Wall Art", "Lighting", "Rugs & Carpets", "Plants", "Decorative Items"]
+    },
+    {
+      "id": 20,
+      "name": "Electronics & Gadgets",
+      "subcategories": ["Smartphones", "Computers", "Tablets", "Accessories", "Headphones", "Smart Home Devices"]
+    },
+    {
+      "id": 21,
+      "name": "Childcare & Kids",
+      "subcategories": ["Daycare", "Nanny", "Baby Supplies", "Toys", "Kid Activities", "School Lunch"]
+    },
+    {
+      "id": 22,
+      "name": "Automotive",
+      "subcategories": ["Car Payment", "Insurance", "Registration", "Repairs", "Tires", "Detailing"]
+    },
+    {
+      "id": 23,
+      "name": "Banking & Finance",
+      "subcategories": ["Bank Fees", "Investment Fees", "Credit Card Fees", "ATM Fees", "Wire Transfers", "Financial Advisor"]
+    },
+    {
+      "id": 24,
+      "name": "Wedding & Events",
+      "subcategories": ["Wedding Planning", "Event Venue", "Catering", "Photography", "Decorations", "Guest Accommodations"]
+    },
+    {
+      "id": 25,
+      "name": "Legal & Professional",
+      "subcategories": ["Attorney Fees", "Accountant", "Notary", "Document Preparation", "Taxes", "Legal Consultation"]
+    },
+    {
+      "id": 26,
+      "name": "Home Improvement",
+      "subcategories": ["Painting", "Flooring", "Roofing", "Windows & Doors", "HVAC", "Plumbing"]
+    },
+    {
+      "id": 27,
+      "name": "Gardening & Outdoor",
+      "subcategories": ["Plants & Seeds", "Tools", "Lawn Care", "Landscaping", "Outdoor Furniture", "Irrigation"]
+    },
+    {
+      "id": 28,
+      "name": "Parking & Tolls",
+      "subcategories": ["Monthly Parking", "Street Parking", "Garage Parking", "Highway Tolls", "Permit Fees", "Valet"]
+    },
+    {
+      "id": 29,
+      "name": "Hobbies & Crafts",
+      "subcategories": ["Arts & Crafts", "Sewing", "Woodworking", "Photography Equipment", "Model Building", "Collecting"]
+    },
+    {
+      "id": 30,
+      "name": "Sports & Recreation",
+      "subcategories": ["Fitness Classes", "Team Sports", "Outdoor Activities", "Sports Equipment", "Recreation Center", "Coaching"]
+    },
+    {
+      "id": 31,
+      "name": "Vehicle Fuel & Maintenance",
+      "subcategories": ["Gas", "Oil Changes", "Tire Rotation", "Car Wash", "Batteries", "Spark Plugs"]
+    },
+    {
+      "id": 32,
+      "name": "Bars & Nightlife",
+      "subcategories": ["Cocktails", "Beer & Wine", "Cover Charges", "Food at Bars", "Karaoke", "Club Admission"]
+    },
+    {
+      "id": 33,
+      "name": "Baby & Pregnancy",
+      "subcategories": ["Prenatal Care", "Maternity Clothes", "Baby Equipment", "Stroller", "Crib", "Formula & Diapers"]
+    },
+    {
+      "id": 34,
+      "name": "Veterinary & Animal Care",
+      "subcategories": ["Vet Checkups", "Vaccinations", "Pet Medication", "Emergency Vet", "Dental Cleaning", "Surgery"]
+    },
+    {
+      "id": 35,
+      "name": "Furniture Repair & Maintenance",
+      "subcategories": ["Upholstery", "Wood Repair", "Leather Care", "Cleaning Service", "Restoration", "Moving"]
+    },
+    {
+      "id": 36,
+      "name": "Music & Instruments",
+      "subcategories": ["Instruments", "Lessons", "Sheet Music", "Concert Tickets", "Equipment Rental", "Repairs"]
+    },
+    {
+      "id": 37,
+      "name": "Memberships & Clubs",
+      "subcategories": ["Gym", "Country Club", "Sports League", "Library Card", "Wholesale Club", "Alumni Association"]
+    },
+    {
+      "id": 38,
+      "name": "Moving & Storage",
+      "subcategories": ["Moving Company", "Storage Unit", "Packing Materials", "Freight", "Relocation Services", "Boxes"]
+    },
+    {
+      "id": 39,
+      "name": "Parking Permits",
+      "subcategories": ["Residential Permit", "Visitor Pass", "Commercial Permit", "Event Parking", "University Parking", "City Permit"]
+    },
+    {
+      "id": 40,
+      "name": "Technology & Internet",
+      "subcategories": ["Internet Service", "Tech Support", "Website Hosting", "Email Services", "VPN", "Software License"]
+    },
+    {
+      "id": 41,
+      "name": "Holidays & Seasonal",
+      "subcategories": ["Christmas", "Halloween Costumes", "Thanksgiving", "New Year", "Easter", "Seasonal Decorations"]
+    },
+    {
+      "id": 42,
+      "name": "Laundry & Cleaning",
+      "subcategories": ["Dry Cleaning", "Laundromat", "Cleaning Service", "Stain Removal", "Ironing Service", "Carpet Cleaning"]
+    },
+    {
+      "id": 43,
+      "name": "Taxi & Rideshare",
+      "subcategories": ["Uber", "Lyft", "Taxi", "Shuttle Service", "Airport Transport", "Carpool"]
+    },
+    {
+      "id": 44,
+      "name": "Tailoring & Alterations",
+      "subcategories": ["Hemming", "Suit Tailoring", "Dress Alterations", "Button Replacement", "Zipper Repair", "Custom Fitting"]
+    },
+    {
+      "id": 45,
+      "name": "Photography",
+      "subcategories": ["Camera Equipment", "Prints", "Editing Software", "Storage", "Studio Rental", "Drone"]
+    },
+    {
+      "id": 46,
+      "name": "Jewelry & Watches",
+      "subcategories": ["Jewelry", "Watches", "Maintenance", "Repair", "Engraving", "Insurance"]
+    },
+    {
+      "id": 47,
+      "name": "Vacation Expenses",
+      "subcategories": ["Rental Car", "Souvenirs", "Activities", "Dining Out", "Attractions", "Travel Guides"]
+    },
+    {
+      "id": 48,
+      "name": "Pharmacy & Medications",
+      "subcategories": ["Prescription Drugs", "Over-the-Counter", "Vitamins", "First Aid", "Medical Supplies", "Testing"]
+    },
+    {
+      "id": 49,
+      "name": "Lawn & Garden",
+      "subcategories": ["Lawn Mowing", "Leaf Removal", "Snow Plowing", "Tree Trimming", "Weed Control", "Mulch"]
+    },
+    {
+      "id": 50,
+      "name": "Books & Reading",
+      "subcategories": ["Hardcover Books", "Paperback Books", "E-books", "Audiobooks", "Book Club Fees", "Library Fines"]
+    },
+    {
+      "id": 51,
+      "name": "Coffee & Tea",
+      "subcategories": ["Coffee Shops", "Tea Shops", "Whole Beans", "Tea Leaves", "Specialty Drinks", "Milk & Additives"]
+    },
+    {
+      "id": 52,
+      "name": "Delivery Services",
+      "subcategories": ["Food Delivery", "Grocery Delivery", "Package Delivery", "Mail Services", "Shipping", "Courier"]
+    },
+    {
+      "id": 53,
+      "name": "Furniture Moving & Assembly",
+      "subcategories": ["Assembly Service", "White Glove Delivery", "Disposal Service", "Installation", "Mounting", "Disassembly"]
+    },
+    {
+      "id": 54,
+      "name": "Childcare Activities",
+      "subcategories": ["After School Programs", "Summer Camp", "Sports Classes", "Music Lessons", "Art Classes", "Tutoring"]
+    },
+    {
+      "id": 55,
+      "name": "Alcohol & Beverages",
+      "subcategories": ["Beer", "Wine", "Liquor", "Mixers", "Non-Alcoholic", "Wine Club"]
+    },
+    {
+      "id": 56,
+      "name": "Debt Payments",
+      "subcategories": ["Credit Card", "Student Loans", "Personal Loans", "Car Loans", "Mortgage", "Medical Debt"]
+    }, 
+    {
+      "id": 57,
+      "name": "Public Transport",
+      "subcategories": ["Bus Pass", "Train Ticket", "Metro Card", "Ferry", "Subway", "Transit Card"]
+    },
+    {
+      "id": 58,
+      "name": "Home Security",
+      "subcategories": ["Alarm System", "Security Cameras", "Locks & Hardware", "Monitoring Service", "Smart Doorbell", "Safe"]
+    },
+    {
+      "id": 59,
+      "name": "Family & Household",
+      "subcategories": ["Family Outings", "Home Entertainment", "Kitchen Supplies", "Bedding", "Towels", "Dinnerware"]
+    },
+    {
+      "id": 60,
+      "name": "Miscellaneous",
+      "subcategories": ["Unexpected Expenses", "Tips & Gratuity", "Charitable Donations", "Cash Withdrawals", "Other Purchases", "Unknown"]
+    }
+  ]
+}
